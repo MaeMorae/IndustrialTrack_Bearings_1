@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+*.pkl
+*.joblib
+XJTU-SY_Bearing_Datasets/
